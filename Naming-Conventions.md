@@ -1,6 +1,7 @@
 Artifact Naming Convention:
 
-Rule: The least amount of entries of a section. 
+Rule: When it comes to naming an artifact, the most common entries should be utilized first. The least amount of entries last per section. 
+
 5 sections that maintain the following order - 
 ````1) platform````
 ````2) type of module````
@@ -12,6 +13,9 @@ Rule: The least amount of entries of a section.
 
 Populated Examples: 
 * bookstore-client-rest-book
+group - io.americanexpress.bookstore
+artifact name - client-rest-book
+
 * synapse-client-rest-book
 
 Bookstore-
