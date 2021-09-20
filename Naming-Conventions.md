@@ -20,6 +20,6 @@ artifact name - client-rest-book
 
 Bookstore-
 * > client 
-* > > client-rest-book
+* > client-rest-book
 
 With a preference to eliminate naming convention by the utilization of hierarchy. However, if doing so, the section should be inside the groupId.
